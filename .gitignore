@@ -1,0 +1,14 @@
+# Course materials (handouts, slides, submissions) are never committed
+*.pdf
+*.pptx
+*.key
+*.zip
+
+# Generated / large artifacts
+*.db
+data/personal_prepared/
+hw2-structure-from-motion/data/personal_prepared/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
